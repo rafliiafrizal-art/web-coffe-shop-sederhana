@@ -1,0 +1,10 @@
+# Mengabaikan folder library yang berat
+node_modules/
+
+# Mengabaikan file rahasia password database
+.env
+backend/.env
+
+# Mengabaikan hasil build/dist (hasil render otomatis)
+dist/
+build/
